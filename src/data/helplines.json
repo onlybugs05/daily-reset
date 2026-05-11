@@ -1,0 +1,46 @@
+{
+  "global": [
+    {
+      "name": "Crisis Text Line",
+      "number": "Text HOME to 741741",
+      "link": "https://www.crisistextline.org/",
+      "type": "chat"
+    }
+  ],
+  "USA": [
+    {
+      "name": "988 Suicide & Crisis Lifeline",
+      "number": "988",
+      "link": "tel:988",
+      "type": "call"
+    },
+    {
+      "name": "The Trevor Project (LGBTQ+)",
+      "number": "1-866-488-7386",
+      "link": "tel:18664887386",
+      "type": "call"
+    }
+  ],
+  "UK": [
+    {
+      "name": "Childline",
+      "number": "0800 1111",
+      "link": "tel:08001111",
+      "type": "call"
+    },
+    {
+      "name": "Shout Crisis Text Line",
+      "number": "Text SHOUT to 85258",
+      "link": "sms:85258",
+      "type": "chat"
+    }
+  ],
+  "Canada": [
+    {
+      "name": "Kids Help Phone",
+      "number": "1-800-668-6868",
+      "link": "tel:18006686868",
+      "type": "call"
+    }
+  ]
+}

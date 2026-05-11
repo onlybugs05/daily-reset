@@ -1,0 +1,115 @@
+{
+  "panic_breathing": {
+    "id": "panic_breathing",
+    "title": "Calm Breathing",
+    "tags": ["panic", "anxiety", "stressed"],
+    "steps": [
+      {
+        "type": "text",
+        "title": "Find Your Center",
+        "body": "Sit comfortably. Plant your feet firmly on the ground. Relax your shoulders."
+      },
+      {
+        "type": "breathing",
+        "pattern": [4, 4, 4],
+        "cycles": 6,
+        "body": "Inhale for 4, hold for 4, exhale for 4."
+      },
+      {
+        "type": "reflection",
+        "prompt": "What is one small thing you can control right now?"
+      }
+    ]
+  },
+  "grounding_54321": {
+    "id": "grounding_54321",
+    "title": "5-4-3-2-1 Grounding",
+    "tags": ["panic", "anxiety", "numb"],
+    "steps": [
+      {
+        "type": "text",
+        "title": "5 Things You See",
+        "body": "Look around and name 5 things you can see right now. Observe their colors and shapes."
+      },
+      {
+        "type": "text",
+        "title": "4 Things You Touch",
+        "body": "Notice 4 things you can feel. The texture of your clothes, the coolness of a surface, or your own skin."
+      },
+      {
+        "type": "text",
+        "title": "3 Things You Hear",
+        "body": "Listen closely. Can you hear a clock ticking? The hum of a fan? Someone talking in the distance?"
+      },
+      {
+        "type": "text",
+        "title": "2 Things You Smell",
+        "body": "Try to identify 2 scents. If you can't smell anything, name your two favorite smells in the world."
+      },
+      {
+        "type": "text",
+        "title": "1 Thing You Taste",
+        "body": "What is one thing you can taste right now? Or imagine the taste of a refreshing piece of fruit."
+      }
+    ]
+  },
+  "thought_dump": {
+    "id": "thought_dump",
+    "title": "Thought Dump",
+    "tags": ["angry", "sad", "stressed"],
+    "steps": [
+      {
+        "type": "text",
+        "title": "Release the Pressure",
+        "body": "Your mind is a busy place. Let's clear some space by writing down whatever is bothering you."
+      },
+      {
+        "type": "reflection",
+        "prompt": "What's on your mind? Don't judge your thoughts, just let them flow out."
+      },
+      {
+        "type": "text",
+        "title": "You've Spilled It",
+        "body": "Notice how it feels to have those thoughts outside of your head. You don't have to carry them all right now."
+      }
+    ]
+  },
+  "quick_stretch": {
+    "id": "quick_stretch",
+    "title": "Quick Release",
+    "tags": ["ok", "stressed", "numb"],
+    "steps": [
+      {
+        "type": "text",
+        "title": "Shoulder Rolls",
+        "body": "Slowly roll your shoulders up to your ears, back, and down. Repeat 5 times."
+      },
+      {
+        "type": "text",
+        "title": "Neck Release",
+        "body": "Gently tilt your head to the left, hold for 5 seconds. Repeat on the right."
+      },
+      {
+        "type": "text",
+        "title": "Full Reach",
+        "body": "Reach your arms high above your head, interlace your fingers, and stretch toward the ceiling. Breathe in deep."
+      }
+    ]
+  },
+  "gratitude_list": {
+    "id": "gratitude_list",
+    "title": "Gratitude Spark",
+    "tags": ["ok", "sad"],
+    "steps": [
+      {
+        "type": "reflection",
+        "prompt": "Name 3 small things that went well today, no matter how tiny."
+      },
+      {
+        "type": "text",
+        "title": "Savor the Good",
+        "body": "Close your eyes for 10 seconds and imagine one of those good things happening again."
+      }
+    ]
+  }
+}
